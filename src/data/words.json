@@ -1,0 +1,17 @@
+[
+  { "id": 1, "day": 1, "word": "abandon", "meaning": "버리다, 포기하다" },
+  { "id": 2, "day": 1, "word": "accurate", "meaning": "정확한, 정밀한" },
+  { "id": 3, "day": 1, "word": "acquire", "meaning": "습득하다, 얻다" },
+  { "id": 4, "day": 1, "word": "adapt", "meaning": "적응하다, 조정하다" },
+  { "id": 5, "day": 1, "word": "adequate", "meaning": "적절한, 충분한" },
+  { "id": 6, "day": 2, "word": "benefit", "meaning": "혜택, 이점; 이익을 얻다" },
+  { "id": 7, "day": 2, "word": "capable", "meaning": "유능한, ~할 수 있는" },
+  { "id": 8, "day": 2, "word": "collaborate", "meaning": "협력하다, 공동 작업하다" },
+  { "id": 9, "day": 2, "word": "comprehend", "meaning": "이해하다, 파악하다" },
+  { "id": 10, "day": 2, "word": "consistent", "meaning": "일관된, 한결같은" },
+  { "id": 11, "day": 3, "word": "demonstrate", "meaning": "증명하다, 시연하다" },
+  { "id": 12, "day": 3, "word": "efficient", "meaning": "효율적인, 능률적인" },
+  { "id": 13, "day": 3, "word": "essential", "meaning": "필수적인, 본질적인" },
+  { "id": 14, "day": 3, "word": "implement", "meaning": "시행하다, 구현하다" },
+  { "id": 15, "day": 3, "word": "significant", "meaning": "중요한, 상당한" }
+]
