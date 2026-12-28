@@ -12320,26 +12320,26 @@
   {
     "id": 2054,
     "day": 42,
-    "word": "ancestor",
-    "meaning": "조상, 선조"
+    "word": "immemorial",
+    "meaning": "태고의, 아주 오래된"
   },
   {
     "id": 2055,
-    "day": 42,
-    "word": "ancient",
-    "meaning": "고대의, 아주 오래된"
-  },
-  {
-    "id": 2056,
     "day": 42,
     "word": "antique",
     "meaning": "골동품, 고대의"
   },
   {
+    "id": 2056,
+    "day": 42,
+    "word": "ancient",
+    "meaning": "고대의, 아주 오래된"
+  },
+  {
     "id": 2057,
     "day": 42,
-    "word": "immemorial",
-    "meaning": "태고의, 아주 오래된"
+    "word": "ancestor",
+    "meaning": "조상, 선조"
   },
   {
     "id": 2058,
@@ -12362,32 +12362,32 @@
   {
     "id": 2061,
     "day": 42,
+    "word": "reminiscent",
+    "meaning": "~을 연상시키는, 회상하는"
+  },
+  {
+    "id": 2062,
+    "day": 42,
+    "word": "souvenir",
+    "meaning": "기념품"
+  },
+  {
+    "id": 2063,
+    "day": 42,
     "word": "annual",
     "meaning": "연례의, 매년의"
   },
   {
-    "id": 2062,
+    "id": 2064,
     "day": 42,
     "word": "biennial",
     "meaning": "2년마다의, 격년의"
   },
   {
-    "id": 2063,
+    "id": 2065,
     "day": 42,
     "word": "decade",
     "meaning": "10년"
-  },
-  {
-    "id": 2064,
-    "day": 42,
-    "word": "epoch",
-    "meaning": "시대, 신기원"
-  },
-  {
-    "id": 2065,
-    "day": 42,
-    "word": "era",
-    "meaning": "시대"
   },
   {
     "id": 2066,
@@ -12398,38 +12398,38 @@
   {
     "id": 2067,
     "day": 42,
-    "word": "reminiscent",
-    "meaning": "~을 연상시키는, 회상하는"
+    "word": "era",
+    "meaning": "시대"
   },
   {
     "id": 2068,
     "day": 42,
-    "word": "souvenir",
-    "meaning": "기념품"
+    "word": "epoch",
+    "meaning": "시대, 신기원"
   },
   {
     "id": 2069,
+    "day": 42,
+    "word": "chronicle",
+    "meaning": "연대기, 기록; 기록하다"
+  },
+  {
+    "id": 2070,
     "day": 42,
     "word": "archive",
     "meaning": "기록 보관소, 보관하다"
   },
   {
-    "id": 2070,
-    "day": 42,
-    "word": "bachelor",
-    "meaning": "학사, 미혼 남성"
-  },
-  {
     "id": 2071,
     "day": 42,
-    "word": "diploma",
-    "meaning": "졸업장, 학위 증서"
+    "word": "semester",
+    "meaning": "학기"
   },
   {
     "id": 2072,
     "day": 42,
-    "word": "semester",
-    "meaning": "학기"
+    "word": "term",
+    "meaning": "용어, 기간, 조건"
   },
   {
     "id": 2073,
@@ -12440,20 +12440,20 @@
   {
     "id": 2074,
     "day": 42,
-    "word": "term",
-    "meaning": "용어, 기간, 조건"
+    "word": "diploma",
+    "meaning": "졸업장, 학위 증서"
   },
   {
     "id": 2075,
     "day": 42,
-    "word": "apply",
-    "meaning": "지원하다, 적용하다"
+    "word": "bachelor",
+    "meaning": "학사, 미혼 남성"
   },
   {
     "id": 2076,
     "day": 42,
-    "word": "enroll",
-    "meaning": "등록하다, 입학하다"
+    "word": "forum",
+    "meaning": "토론회, 공개 토론의 장"
   },
   {
     "id": 2077,
@@ -12464,62 +12464,62 @@
   {
     "id": 2078,
     "day": 42,
-    "word": "forum",
-    "meaning": "토론회, 공개 토론의 장"
+    "word": "apply",
+    "meaning": "지원하다, 적용하다"
   },
   {
     "id": 2079,
-    "day": 42,
-    "word": "register",
-    "meaning": "등록하다, 기록하다; 명부"
-  },
-  {
-    "id": 2080,
     "day": 42,
     "word": "volunteer",
     "meaning": "자원봉사자, 자진해서 하다"
   },
   {
+    "id": 2080,
+    "day": 42,
+    "word": "register",
+    "meaning": "등록하다, 기록하다; 명부"
+  },
+  {
     "id": 2081,
+    "day": 42,
+    "word": "enroll",
+    "meaning": "등록하다, 입학하다"
+  },
+  {
+    "id": 2082,
     "day": 42,
     "word": "attend",
     "meaning": "참석하다, 주의를 기울이다"
   },
   {
-    "id": 2082,
-    "day": 42,
-    "word": "displace",
-    "meaning": "대체하다, 쫓아내다"
-  },
-  {
     "id": 2083,
-    "day": 42,
-    "word": "diversity",
-    "meaning": "다양성"
-  },
-  {
-    "id": 2084,
-    "day": 42,
-    "word": "frontier",
-    "meaning": "국경, 개척지, 미개척 분야"
-  },
-  {
-    "id": 2085,
-    "day": 42,
-    "word": "range",
-    "meaning": "범위, 다양성; ~에 이르다"
-  },
-  {
-    "id": 2086,
     "day": 42,
     "word": "unattended",
     "meaning": "방치된, 돌보는 사람이 없는"
   },
   {
+    "id": 2084,
+    "day": 42,
+    "word": "range",
+    "meaning": "범위, 다양성; ~에 이르다"
+  },
+  {
+    "id": 2085,
+    "day": 42,
+    "word": "frontier",
+    "meaning": "국경, 개척지, 미개척 분야"
+  },
+  {
+    "id": 2086,
+    "day": 42,
+    "word": "displace",
+    "meaning": "대체하다, 쫓아내다"
+  },
+  {
     "id": 2087,
     "day": 42,
-    "word": "appreciate",
-    "meaning": "감사하다, 진가를 알아보다"
+    "word": "diversity",
+    "meaning": "다양성"
   },
   {
     "id": 2088,
@@ -12530,32 +12530,32 @@
   {
     "id": 2089,
     "day": 42,
-    "word": "discrete",
-    "meaning": "별개의, 분리된"
-  },
-  {
-    "id": 2090,
-    "day": 42,
     "word": "discriminate",
     "meaning": "차별하다, 구별하다"
   },
   {
-    "id": 2091,
+    "id": 2090,
     "day": 42,
-    "word": "divorce",
-    "meaning": "이혼, 분리하다"
+    "word": "discrete",
+    "meaning": "별개의, 분리된"
   },
   {
-    "id": 2092,
+    "id": 2091,
     "day": 42,
     "word": "separate",
     "meaning": "분리하다; 분리된, 별개의"
   },
   {
+    "id": 2092,
+    "day": 42,
+    "word": "divorce",
+    "meaning": "이혼, 분리하다"
+  },
+  {
     "id": 2093,
     "day": 42,
-    "word": "appraise",
-    "meaning": "평가하다, 감정하다"
+    "word": "appreciate",
+    "meaning": "감사하다, 진가를 알아보다"
   },
   {
     "id": 2094,
@@ -12566,20 +12566,20 @@
   {
     "id": 2095,
     "day": 42,
-    "word": "evaluate",
+    "word": "appraise",
     "meaning": "평가하다, 감정하다"
   },
   {
     "id": 2096,
     "day": 42,
-    "word": "grave",
-    "meaning": "심각한, 중대한, 무덤"
+    "word": "value",
+    "meaning": "가치, 가치 있게 여기다"
   },
   {
     "id": 2097,
     "day": 42,
-    "word": "gravity",
-    "meaning": "중력, 심각성"
+    "word": "evaluate",
+    "meaning": "평가하다, 감정하다"
   },
   {
     "id": 2098,
@@ -12590,2405 +12590,2411 @@
   {
     "id": 2099,
     "day": 42,
-    "word": "value",
-    "meaning": "가치, 가치 있게 여기다"
+    "word": "grave",
+    "meaning": "심각한, 중대한, 무덤"
   },
   {
     "id": 2100,
+    "day": 42,
+    "word": "gravity",
+    "meaning": "중력, 심각성"
+  },
+  {
+    "id": 2101,
     "day": 43,
     "word": "civil service",
     "meaning": "공무원직, 행정직"
   },
   {
-    "id": 2101,
+    "id": 2102,
     "day": 43,
     "word": "public official",
     "meaning": "공무원, 공직자"
   },
   {
-    "id": 2102,
+    "id": 2103,
     "day": 43,
     "word": "workforce",
     "meaning": "노동력, 전 직원"
   },
   {
-    "id": 2103,
+    "id": 2104,
     "day": 43,
     "word": "associated materials",
     "meaning": "관련 자료"
   },
   {
-    "id": 2104,
+    "id": 2105,
     "day": 43,
     "word": "directory",
     "meaning": "안내서, 전화번호부, 디렉터리"
   },
   {
-    "id": 2105,
+    "id": 2106,
     "day": 43,
     "word": "documentation",
     "meaning": "문서화, 기록 자료"
   },
   {
-    "id": 2106,
+    "id": 2107,
     "day": 43,
     "word": "paperwork",
     "meaning": "서류 작업, 문서 업무"
   },
   {
-    "id": 2107,
+    "id": 2108,
     "day": 43,
     "word": "quota",
     "meaning": "할당량, 한도"
   },
   {
-    "id": 2108,
+    "id": 2109,
     "day": 43,
     "word": "spreadsheet",
     "meaning": "스프레드시트, 표 계산 프로그램"
   },
   {
-    "id": 2109,
+    "id": 2110,
     "day": 43,
     "word": "workload",
     "meaning": "업무량, 작업량"
   },
   {
-    "id": 2110,
+    "id": 2111,
     "day": 43,
     "word": "agenda",
     "meaning": "의제, 안건"
   },
   {
-    "id": 2111,
+    "id": 2112,
     "day": 43,
     "word": "authorize",
     "meaning": "권한을 부여하다, 승인하다"
   },
   {
-    "id": 2112,
+    "id": 2113,
     "day": 43,
     "word": "brainstorm",
     "meaning": "브레인스토밍하다, 아이디어를 모으다"
   },
   {
-    "id": 2113,
+    "id": 2114,
     "day": 43,
     "word": "commence",
     "meaning": "시작하다, 개시하다"
   },
   {
-    "id": 2114,
+    "id": 2115,
     "day": 43,
     "word": "confirmation",
     "meaning": "확인, 확정"
   },
   {
-    "id": 2115,
+    "id": 2116,
     "day": 43,
     "word": "file",
     "meaning": "서류철, (소송·신청서를) 제출하다"
   },
   {
-    "id": 2116,
+    "id": 2117,
     "day": 43,
     "word": "revision",
     "meaning": "수정, 개정판"
   },
   {
-    "id": 2117,
+    "id": 2118,
     "day": 43,
     "word": "audit",
     "meaning": "회계 감사, 감사하다"
   },
   {
-    "id": 2118,
+    "id": 2119,
     "day": 43,
     "word": "demanding",
     "meaning": "힘든, 요구가 많은"
   },
   {
-    "id": 2119,
+    "id": 2120,
     "day": 43,
     "word": "in-depth",
     "meaning": "심층적인, 철저한"
   },
   {
-    "id": 2120,
+    "id": 2121,
     "day": 43,
     "word": "introductory",
     "meaning": "입문의, 도입의"
   },
   {
-    "id": 2121,
+    "id": 2122,
     "day": 43,
     "word": "offset",
     "meaning": "상쇄하다, 벌충하다"
   },
   {
-    "id": 2122,
+    "id": 2123,
     "day": 43,
     "word": "optimal",
     "meaning": "최적의, 최선의"
   },
   {
-    "id": 2123,
+    "id": 2124,
     "day": 43,
     "word": "overview",
     "meaning": "개요, 개관"
   },
   {
-    "id": 2124,
+    "id": 2125,
     "day": 43,
     "word": "have yet to RV",
     "meaning": "아직 ~하지 못하다"
   },
   {
-    "id": 2125,
+    "id": 2126,
     "day": 43,
     "word": "inventory",
     "meaning": "재고, 재고 목록"
   },
   {
-    "id": 2126,
+    "id": 2127,
     "day": 43,
     "word": "periodically",
     "meaning": "주기적으로, 정기적으로"
   },
   {
-    "id": 2127,
+    "id": 2128,
     "day": 43,
     "word": "proofread",
     "meaning": "교정하다, 오탈자를 검토하다"
   },
   {
-    "id": 2128,
+    "id": 2129,
     "day": 43,
     "word": "representative",
     "meaning": "대표자, 담당자; 대표하는"
   },
   {
-    "id": 2129,
+    "id": 2130,
     "day": 43,
     "word": "setup",
     "meaning": "구성, 조직, 설치"
   },
   {
-    "id": 2130,
+    "id": 2131,
     "day": 43,
     "word": "expansion",
     "meaning": "확장, 팽창"
   },
   {
-    "id": 2131,
+    "id": 2132,
     "day": 43,
     "word": "follow up with",
     "meaning": "~에 대해 후속 조치를 취하다"
   },
   {
-    "id": 2132,
+    "id": 2133,
     "day": 43,
     "word": "lease",
     "meaning": "임대차 계약, 임대하다"
   },
   {
-    "id": 2133,
+    "id": 2134,
     "day": 43,
     "word": "specialize in",
     "meaning": "~을 전문으로 하다, 전공하다"
   },
   {
-    "id": 2134,
+    "id": 2135,
     "day": 43,
     "word": "target",
     "meaning": "목표, 표적, 겨냥하다"
   },
   {
-    "id": 2135,
+    "id": 2136,
     "day": 43,
     "word": "timekeeping",
     "meaning": "시간 측정, 근태 관리"
   },
   {
-    "id": 2136,
+    "id": 2137,
     "day": 43,
     "word": "track",
     "meaning": "길, 선로, 추적하다"
   },
   {
-    "id": 2137,
+    "id": 2138,
     "day": 43,
     "word": "census",
     "meaning": "인구 조사"
   },
   {
-    "id": 2138,
+    "id": 2139,
     "day": 43,
     "word": "credential",
     "meaning": "자격 증명, 신임장"
   },
   {
-    "id": 2139,
+    "id": 2140,
     "day": 43,
     "word": "focus group",
     "meaning": "포커스 그룹, 표적 집단"
   },
   {
-    "id": 2140,
+    "id": 2141,
     "day": 43,
     "word": "on-site inspection",
     "meaning": "현장 점검, 현장 검사"
   },
   {
-    "id": 2141,
+    "id": 2142,
     "day": 43,
     "word": "publicity",
     "meaning": "홍보, 언론의 관심, 세간의 이목"
   },
   {
-    "id": 2142,
+    "id": 2143,
     "day": 43,
     "word": "resolution",
     "meaning": "해결, 결의안, 결심, 해상도"
   },
   {
-    "id": 2143,
+    "id": 2144,
     "day": 43,
     "word": "given",
     "meaning": "~을 고려하면, 정해진"
   },
   {
-    "id": 2144,
+    "id": 2145,
     "day": 43,
     "word": "in light of",
     "meaning": "~을 고려하여, ~에 비추어"
   },
   {
-    "id": 2145,
+    "id": 2146,
     "day": 43,
     "word": "markedly",
     "meaning": "현저하게, 두드러지게"
   },
   {
-    "id": 2146,
+    "id": 2147,
     "day": 43,
     "word": "overly",
     "meaning": "지나치게, 몹시"
   },
   {
-    "id": 2147,
+    "id": 2148,
     "day": 43,
     "word": "persistently",
     "meaning": "끈질기게, 지속적으로"
   },
   {
-    "id": 2148,
+    "id": 2149,
     "day": 43,
     "word": "pilot test",
     "meaning": "시범 테스트, 예비 시험"
   },
   {
-    "id": 2149,
+    "id": 2150,
     "day": 43,
     "word": "statement",
     "meaning": "진술, 성명서, 명세서"
   },
   {
-    "id": 2150,
+    "id": 2151,
     "day": 44,
     "word": "cover letter",
     "meaning": "자기소개서, 첨부 편지"
   },
   {
-    "id": 2151,
+    "id": 2152,
     "day": 44,
     "word": "job posting",
     "meaning": "구인 공고, 채용 공고"
   },
   {
-    "id": 2152,
+    "id": 2153,
     "day": 44,
     "word": "portfolio",
     "meaning": "포트폴리오, 작품집, 투자 자산 목록"
   },
   {
-    "id": 2153,
+    "id": 2154,
     "day": 44,
     "word": "background check",
     "meaning": "신원 조회"
   },
   {
-    "id": 2154,
+    "id": 2155,
     "day": 44,
     "word": "full-time",
     "meaning": "정규직의, 전임의"
   },
   {
-    "id": 2155,
+    "id": 2156,
     "day": 44,
     "word": "OJT (on-the-job training)",
     "meaning": "현장 직무 교육"
   },
   {
-    "id": 2156,
+    "id": 2157,
     "day": 44,
     "word": "onboarding",
     "meaning": "신입 사원 온보딩, 입사 적응 교육"
   },
   {
-    "id": 2157,
+    "id": 2158,
     "day": 44,
     "word": "reference letter",
     "meaning": "추천서"
   },
   {
-    "id": 2158,
+    "id": 2159,
     "day": 44,
     "word": "school transcript",
     "meaning": "성적 증명서"
   },
   {
-    "id": 2159,
+    "id": 2160,
     "day": 44,
     "word": "work ethic",
     "meaning": "직업 윤리"
   },
   {
-    "id": 2160,
+    "id": 2161,
     "day": 44,
     "word": "attire",
     "meaning": "복장, 의복"
   },
   {
-    "id": 2161,
+    "id": 2162,
     "day": 44,
     "word": "contract position",
     "meaning": "계약직"
   },
   {
-    "id": 2162,
+    "id": 2163,
     "day": 44,
     "word": "employment agreement",
     "meaning": "고용 계약서"
   },
   {
-    "id": 2163,
+    "id": 2164,
     "day": 44,
     "word": "paid position",
     "meaning": "유급 직책"
   },
   {
-    "id": 2164,
+    "id": 2165,
     "day": 44,
     "word": "turnover",
     "meaning": "매출액, 이직률"
   },
   {
-    "id": 2165,
+    "id": 2166,
     "day": 44,
     "word": "unemployment",
     "meaning": "실업, 실업률"
   },
   {
-    "id": 2166,
+    "id": 2167,
     "day": 44,
     "word": "administrative",
     "meaning": "행정의, 관리의"
   },
   {
-    "id": 2167,
+    "id": 2168,
     "day": 44,
     "word": "committee",
     "meaning": "위원회"
   },
   {
-    "id": 2168,
+    "id": 2169,
     "day": 44,
     "word": "dress code",
     "meaning": "복장 규정"
   },
   {
-    "id": 2169,
+    "id": 2170,
     "day": 44,
     "word": "head",
     "meaning": "대표, 우두머리, ~로 향하다"
   },
   {
-    "id": 2170,
+    "id": 2171,
     "day": 44,
     "word": "in-house",
     "meaning": "사내의, 자체의"
   },
   {
-    "id": 2171,
+    "id": 2172,
     "day": 44,
     "word": "management",
     "meaning": "경영, 관리"
   },
   {
-    "id": 2172,
+    "id": 2173,
     "day": 44,
     "word": "monitor",
     "meaning": "감시하다, 관찰하다"
   },
   {
-    "id": 2173,
+    "id": 2174,
     "day": 44,
     "word": "career advancement",
     "meaning": "경력 발전, 승진"
   },
   {
-    "id": 2174,
+    "id": 2175,
     "day": 44,
     "word": "disciplinary",
     "meaning": "징계의, 규율의"
   },
   {
-    "id": 2175,
+    "id": 2176,
     "day": 44,
     "word": "exemplary",
     "meaning": "모범적인, 본보기가 되는"
   },
   {
-    "id": 2176,
+    "id": 2177,
     "day": 44,
     "word": "marital status",
     "meaning": "혼인 여부"
   },
   {
-    "id": 2177,
+    "id": 2178,
     "day": 44,
     "word": "maternity leave",
     "meaning": "출산 휴가"
   },
   {
-    "id": 2178,
+    "id": 2179,
     "day": 44,
     "word": "payroll",
     "meaning": "급여 대장, 총 급여액"
   },
   {
-    "id": 2179,
+    "id": 2180,
     "day": 44,
     "word": "relocate",
     "meaning": "이전하다, 이주하다"
   },
   {
-    "id": 2180,
+    "id": 2181,
     "day": 44,
     "word": "balance",
     "meaning": "균형, 잔액"
   },
   {
-    "id": 2181,
+    "id": 2182,
     "day": 44,
     "word": "by check",
     "meaning": "수표로"
   },
   {
-    "id": 2182,
+    "id": 2183,
     "day": 44,
     "word": "credit card statement",
     "meaning": "신용카드 명세서"
   },
   {
-    "id": 2183,
+    "id": 2184,
     "day": 44,
     "word": "deficit",
     "meaning": "적자, 부족액"
   },
   {
-    "id": 2184,
+    "id": 2185,
     "day": 44,
     "word": "fiscal",
     "meaning": "재정의, 회계의"
   },
   {
-    "id": 2185,
+    "id": 2186,
     "day": 44,
     "word": "installment",
     "meaning": "할부(금), 분납"
   },
   {
-    "id": 2186,
+    "id": 2187,
     "day": 44,
     "word": "at no charge",
     "meaning": "무료로"
   },
   {
-    "id": 2187,
+    "id": 2188,
     "day": 44,
     "word": "bid",
     "meaning": "입찰, 입찰하다, 노력"
   },
   {
-    "id": 2188,
+    "id": 2189,
     "day": 44,
     "word": "outsource",
     "meaning": "외주를 주다, 아웃소싱하다"
   },
   {
-    "id": 2189,
+    "id": 2190,
     "day": 44,
     "word": "signature",
     "meaning": "서명, 특징"
   },
   {
-    "id": 2190,
+    "id": 2191,
     "day": 44,
     "word": "subcontract",
     "meaning": "하청을 주다, 하도급 계약"
   },
   {
-    "id": 2191,
+    "id": 2192,
     "day": 44,
     "word": "transaction",
     "meaning": "거래, 매매"
   },
   {
-    "id": 2192,
+    "id": 2193,
     "day": 44,
     "word": "wire transfer",
     "meaning": "계좌 이체, 전신 송금"
   },
   {
-    "id": 2193,
+    "id": 2194,
     "day": 44,
     "word": "beneficiary",
     "meaning": "수혜자, 수익자"
   },
   {
-    "id": 2194,
+    "id": 2195,
     "day": 44,
     "word": "compensation",
     "meaning": "보상, 보상금"
   },
   {
-    "id": 2195,
+    "id": 2196,
     "day": 44,
     "word": "early termination fee",
     "meaning": "중도 해지 수수료"
   },
   {
-    "id": 2196,
+    "id": 2197,
     "day": 44,
     "word": "expiration date",
     "meaning": "만료일, 유효 기간"
   },
   {
-    "id": 2197,
+    "id": 2198,
     "day": 44,
     "word": "fine",
     "meaning": "벌금, 벌금을 부과하다, 미세한"
   },
   {
-    "id": 2198,
+    "id": 2199,
     "day": 44,
     "word": "operating fund",
     "meaning": "운영 자금"
   },
   {
-    "id": 2199,
+    "id": 2200,
     "day": 44,
     "word": "renewal",
     "meaning": "갱신, 재개, 재개발"
   },
   {
-    "id": 2200,
+    "id": 2201,
     "day": 45,
     "word": "convention",
     "meaning": "관습, 대회, 협약"
   },
   {
-    "id": 2201,
+    "id": 2202,
     "day": 45,
     "word": "exposition",
     "meaning": "박람회, 설명"
   },
   {
-    "id": 2202,
+    "id": 2203,
     "day": 45,
     "word": "recital",
     "meaning": "독주회, 발표회, 낭송"
   },
   {
-    "id": 2203,
+    "id": 2204,
     "day": 45,
     "word": "alumni",
     "meaning": "졸업생들, 동창생"
   },
   {
-    "id": 2204,
+    "id": 2205,
     "day": 45,
     "word": "banquet",
     "meaning": "연회, 만찬"
   },
   {
-    "id": 2205,
+    "id": 2206,
     "day": 45,
     "word": "book",
     "meaning": "책, 예약하다"
   },
   {
-    "id": 2206,
+    "id": 2207,
     "day": 45,
     "word": "farewell gathering",
     "meaning": "송별회"
   },
   {
-    "id": 2207,
+    "id": 2208,
     "day": 45,
     "word": "outreach program",
     "meaning": "지역 사회 봉사 프로그램, 대외 지원 프로그램"
   },
   {
-    "id": 2208,
+    "id": 2209,
     "day": 45,
     "word": "registration",
     "meaning": "등록, 접수"
   },
   {
-    "id": 2209,
+    "id": 2210,
     "day": 45,
     "word": "reunion",
     "meaning": "재회, 동창회"
   },
   {
-    "id": 2210,
+    "id": 2211,
     "day": 45,
     "word": "brochure",
     "meaning": "안내 책자, 브로슈어"
   },
   {
-    "id": 2211,
+    "id": 2212,
     "day": 45,
     "word": "keynote",
     "meaning": "기조연설, 핵심 요지"
   },
   {
-    "id": 2212,
+    "id": 2213,
     "day": 45,
     "word": "observance",
     "meaning": "준수, 의식 거행"
   },
   {
-    "id": 2213,
+    "id": 2214,
     "day": 45,
     "word": "patronize",
     "meaning": "단골로 이용하다, 거들먹거리다"
   },
   {
-    "id": 2214,
+    "id": 2215,
     "day": 45,
     "word": "proceeds",
     "meaning": "수익금, 매상고"
   },
   {
-    "id": 2215,
+    "id": 2216,
     "day": 45,
     "word": "showcase",
     "meaning": "선보이다, 전시하다; 진열장"
   },
   {
-    "id": 2216,
+    "id": 2217,
     "day": 45,
     "word": "voucher",
     "meaning": "상품권, 할인권, 증빙 서류"
   },
   {
-    "id": 2217,
+    "id": 2218,
     "day": 45,
     "word": "admission",
     "meaning": "입장, 입학, 인정"
   },
   {
-    "id": 2218,
+    "id": 2219,
     "day": 45,
     "word": "attendee",
     "meaning": "참석자"
   },
   {
-    "id": 2219,
+    "id": 2220,
     "day": 45,
     "word": "booklet",
     "meaning": "소책자, 안내 책자"
   },
   {
-    "id": 2220,
+    "id": 2221,
     "day": 45,
     "word": "catering",
     "meaning": "케이터링, 음식 조달"
   },
   {
-    "id": 2221,
+    "id": 2222,
     "day": 45,
     "word": "entry",
     "meaning": "입장, 출품작, 항목"
   },
   {
-    "id": 2222,
+    "id": 2223,
     "day": 45,
     "word": "handout",
     "meaning": "유인물, 배포 자료"
   },
   {
-    "id": 2223,
+    "id": 2224,
     "day": 45,
     "word": "opening",
     "meaning": "공석, 개시"
   },
   {
-    "id": 2224,
+    "id": 2225,
     "day": 45,
     "word": "audiovisual",
     "meaning": "시청각의"
   },
   {
-    "id": 2225,
+    "id": 2226,
     "day": 45,
     "word": "complimentary",
     "meaning": "무료의, 칭찬하는"
   },
   {
-    "id": 2226,
+    "id": 2227,
     "day": 45,
     "word": "cuisine",
     "meaning": "요리, 요리법"
   },
   {
-    "id": 2227,
+    "id": 2228,
     "day": 45,
     "word": "culinary",
     "meaning": "요리의, 주방의"
   },
   {
-    "id": 2228,
+    "id": 2229,
     "day": 45,
     "word": "redeemable",
     "meaning": "(쿠폰 등을) 교환할 수 있는, 상환 가능한"
   },
   {
-    "id": 2229,
+    "id": 2230,
     "day": 45,
     "word": "sightseeing",
     "meaning": "관광, 구경"
   },
   {
-    "id": 2230,
+    "id": 2231,
     "day": 45,
     "word": "venue",
     "meaning": "장소, 개최지"
   },
   {
-    "id": 2231,
+    "id": 2232,
     "day": 45,
     "word": "electronically",
     "meaning": "전자적으로"
   },
   {
-    "id": 2232,
+    "id": 2233,
     "day": 45,
     "word": "hands-on",
     "meaning": "직접 해보는, 실습의"
   },
   {
-    "id": 2233,
+    "id": 2234,
     "day": 45,
     "word": "picturesque",
     "meaning": "그림 같은, 아름다운"
   },
   {
-    "id": 2234,
+    "id": 2235,
     "day": 45,
     "word": "post",
     "meaning": "게시하다, 발송하다; 직책, 우편물"
   },
   {
-    "id": 2235,
+    "id": 2236,
     "day": 45,
     "word": "refreshment",
     "meaning": "다과, 가벼운 음식물, 기분 전환"
   },
   {
-    "id": 2236,
+    "id": 2237,
     "day": 45,
     "word": "residential",
     "meaning": "주거의, 주택가의"
   },
   {
-    "id": 2237,
+    "id": 2238,
     "day": 45,
     "word": "attentively",
     "meaning": "주의 깊게, 세심히"
   },
   {
-    "id": 2238,
+    "id": 2239,
     "day": 45,
     "word": "easy-to-follow instructions",
     "meaning": "따라 하기 쉬운 안내문"
   },
   {
-    "id": 2239,
+    "id": 2240,
     "day": 45,
     "word": "layout",
     "meaning": "배치, 설계도"
   },
   {
-    "id": 2240,
+    "id": 2241,
     "day": 45,
     "word": "power outage",
     "meaning": "정전"
   },
   {
-    "id": 2241,
+    "id": 2242,
     "day": 45,
     "word": "timely",
     "meaning": "시기적절한, 때맞춘"
   },
   {
-    "id": 2242,
+    "id": 2243,
     "day": 45,
     "word": "turnout",
     "meaning": "참석자 수, 투표율"
   },
   {
-    "id": 2243,
+    "id": 2244,
     "day": 45,
     "word": "amenity",
     "meaning": "편의 시설"
   },
   {
-    "id": 2244,
+    "id": 2245,
     "day": 45,
     "word": "civil complaint",
     "meaning": "민원"
   },
   {
-    "id": 2245,
+    "id": 2246,
     "day": 45,
     "word": "designated area",
     "meaning": "지정 구역"
   },
   {
-    "id": 2246,
+    "id": 2247,
     "day": 45,
     "word": "online inquiry form",
     "meaning": "온라인 문의 양식"
   },
   {
-    "id": 2247,
+    "id": 2248,
     "day": 45,
     "word": "rest assured",
     "meaning": "안심하다, 확신하다"
   },
   {
-    "id": 2248,
+    "id": 2249,
     "day": 45,
     "word": "seamless",
     "meaning": "매끄러운, 이음매 없는"
   },
   {
-    "id": 2249,
+    "id": 2250,
     "day": 45,
     "word": "state-certified",
     "meaning": "국가 공인된"
   },
   {
-    "id": 2250,
+    "id": 2251,
     "day": 46,
     "word": "CC (Carbon Copy)",
     "meaning": "참조, 동시 사본"
   },
   {
-    "id": 2251,
+    "id": 2252,
     "day": 46,
     "word": "forward",
     "meaning": "앞으로, (편지·이메일 등을) 전달하다"
   },
   {
-    "id": 2252,
+    "id": 2253,
     "day": 46,
     "word": "sincerely",
     "meaning": "진심으로, (편지 끝맺음) ~ 올림"
   },
   {
-    "id": 2253,
+    "id": 2254,
     "day": 46,
     "word": "courier",
     "meaning": "택배 기사, 특사"
   },
   {
-    "id": 2254,
+    "id": 2255,
     "day": 46,
     "word": "dispatch",
     "meaning": "파견하다, 발송하다"
   },
   {
-    "id": 2255,
+    "id": 2256,
     "day": 46,
     "word": "fairly",
     "meaning": "꽤, 공정하게"
   },
   {
-    "id": 2256,
+    "id": 2257,
     "day": 46,
     "word": "pharmacist",
     "meaning": "약사"
   },
   {
-    "id": 2257,
+    "id": 2258,
     "day": 46,
     "word": "retailer",
     "meaning": "소매업자, 소매점"
   },
   {
-    "id": 2258,
+    "id": 2259,
     "day": 46,
     "word": "ship",
     "meaning": "선적하다, 배송하다; 배"
   },
   {
-    "id": 2259,
+    "id": 2260,
     "day": 46,
     "word": "stunning",
     "meaning": "매우 아름다운, 깜짝 놀랄 만한"
   },
   {
-    "id": 2260,
+    "id": 2261,
     "day": 46,
     "word": "automotive",
     "meaning": "자동차의"
   },
   {
-    "id": 2261,
+    "id": 2262,
     "day": 46,
     "word": "cutting-edge",
     "meaning": "최첨단의"
   },
   {
-    "id": 2262,
+    "id": 2263,
     "day": 46,
     "word": "office supplies",
     "meaning": "사무용품"
   },
   {
-    "id": 2263,
+    "id": 2264,
     "day": 46,
     "word": "remainder",
     "meaning": "나머지, 잔여물"
   },
   {
-    "id": 2264,
+    "id": 2265,
     "day": 46,
     "word": "state-of-the-art",
     "meaning": "최첨단의, 최신식의"
   },
   {
-    "id": 2265,
+    "id": 2266,
     "day": 46,
     "word": "up-to-date",
     "meaning": "최신의, 현대적인"
   },
   {
-    "id": 2266,
+    "id": 2267,
     "day": 46,
     "word": "complex",
     "meaning": "복잡한, 복합 단지"
   },
   {
-    "id": 2267,
+    "id": 2268,
     "day": 46,
     "word": "high-profile",
     "meaning": "이목을 끄는, 세간의 주목을 받는"
   },
   {
-    "id": 2268,
+    "id": 2269,
     "day": 46,
     "word": "infrastructure",
     "meaning": "기반 시설, 사회 간접 자본"
   },
   {
-    "id": 2269,
+    "id": 2270,
     "day": 46,
     "word": "landscaping",
     "meaning": "조경, 정원 가꾸기"
   },
   {
-    "id": 2270,
+    "id": 2271,
     "day": 46,
     "word": "warehouse",
     "meaning": "창고, 물류 창고"
   },
   {
-    "id": 2271,
+    "id": 2272,
     "day": 46,
     "word": "wear and tear",
     "meaning": "마모, 손상"
   },
   {
-    "id": 2272,
+    "id": 2273,
     "day": 46,
     "word": "biased",
     "meaning": "편향된, 편견을 가진"
   },
   {
-    "id": 2273,
+    "id": 2274,
     "day": 46,
     "word": "nature reserve",
     "meaning": "자연 보호 구역"
   },
   {
-    "id": 2274,
+    "id": 2275,
     "day": 46,
     "word": "on-call security specialist",
     "meaning": "상시 대기 보안 전문가"
   },
   {
-    "id": 2275,
+    "id": 2276,
     "day": 46,
     "word": "public figure",
     "meaning": "공인, 유명 인사"
   },
   {
-    "id": 2276,
+    "id": 2277,
     "day": 46,
     "word": "unauthorized entrance",
     "meaning": "무단 출입"
   },
   {
-    "id": 2277,
+    "id": 2278,
     "day": 46,
     "word": "ventilation",
     "meaning": "환기, 통풍"
   },
   {
-    "id": 2278,
+    "id": 2279,
     "day": 46,
     "word": "wilderness",
     "meaning": "황무지, 야생 지역"
   },
   {
-    "id": 2279,
+    "id": 2280,
     "day": 46,
     "word": "defective",
     "meaning": "결함이 있는, 불량의"
   },
   {
-    "id": 2280,
+    "id": 2281,
     "day": 46,
     "word": "floor plan",
     "meaning": "평면도"
   },
   {
-    "id": 2281,
+    "id": 2282,
     "day": 46,
     "word": "mergers and acquisitions (M&A)",
     "meaning": "인수 합병"
   },
   {
-    "id": 2282,
+    "id": 2283,
     "day": 46,
     "word": "network",
     "meaning": "연결망, 인맥"
   },
   {
-    "id": 2283,
+    "id": 2284,
     "day": 46,
     "word": "product demonstration",
     "meaning": "제품 시연"
   },
   {
-    "id": 2284,
+    "id": 2285,
     "day": 46,
     "word": "self-employed",
     "meaning": "자영업의, 프리랜서의"
   },
   {
-    "id": 2285,
+    "id": 2286,
     "day": 46,
     "word": "sign up for",
     "meaning": "~에 등록하다, 신청하다"
   },
   {
-    "id": 2286,
+    "id": 2287,
     "day": 46,
     "word": "customized",
     "meaning": "맞춤형의, 주문 제작된"
   },
   {
-    "id": 2287,
+    "id": 2288,
     "day": 46,
     "word": "domestic",
     "meaning": "국내의, 가정의"
   },
   {
-    "id": 2288,
+    "id": 2289,
     "day": 46,
     "word": "household",
     "meaning": "가정, 가구"
   },
   {
-    "id": 2289,
+    "id": 2290,
     "day": 46,
     "word": "overcrowding",
     "meaning": "과밀, 지나친 혼잡"
   },
   {
-    "id": 2290,
+    "id": 2291,
     "day": 46,
     "word": "subscription",
     "meaning": "구독, 정기 구독료"
   },
   {
-    "id": 2291,
+    "id": 2292,
     "day": 46,
     "word": "tailored",
     "meaning": "맞춤의, 특화된"
   },
   {
-    "id": 2292,
+    "id": 2293,
     "day": 46,
     "word": "to this end",
     "meaning": "이러한 목적으로, 이를 위해"
   },
   {
-    "id": 2293,
+    "id": 2294,
     "day": 46,
     "word": "arrival",
     "meaning": "도착"
   },
   {
-    "id": 2294,
+    "id": 2295,
     "day": 46,
     "word": "carry-on",
     "meaning": "기내 반입 수하물"
   },
   {
-    "id": 2295,
+    "id": 2296,
     "day": 46,
     "word": "departure",
     "meaning": "출발, 이탈"
   },
   {
-    "id": 2296,
+    "id": 2297,
     "day": 46,
     "word": "litter",
     "meaning": "쓰레기, 어지르다"
   },
   {
-    "id": 2297,
+    "id": 2298,
     "day": 46,
     "word": "overheat",
     "meaning": "과열되다, 과열시키다"
   },
   {
-    "id": 2298,
+    "id": 2299,
     "day": 46,
     "word": "round trip",
     "meaning": "왕복 여행"
   },
   {
-    "id": 2299,
+    "id": 2300,
     "day": 46,
     "word": "sanitation",
     "meaning": "위생, 공중 위생 시설"
   },
   {
-    "id": 2300,
+    "id": 2301,
     "day": 47,
     "word": "abide by",
     "meaning": "~을 지키다, 따르다"
   },
   {
-    "id": 2301,
+    "id": 2302,
     "day": 47,
     "word": "account for",
     "meaning": "~을 설명하다, 차지하다"
   },
   {
-    "id": 2302,
+    "id": 2303,
     "day": 47,
     "word": "ahead of",
     "meaning": "~보다 앞서, ~전에"
   },
   {
-    "id": 2303,
+    "id": 2304,
     "day": 47,
     "word": "along with",
     "meaning": "~와 함께"
   },
   {
-    "id": 2304,
+    "id": 2305,
     "day": 47,
     "word": "apart from",
     "meaning": "~을 제외하고, ~뿐만 아니라"
   },
   {
-    "id": 2305,
+    "id": 2306,
     "day": 47,
     "word": "apply for",
     "meaning": "~에 지원하다, 신청하다"
   },
   {
-    "id": 2306,
+    "id": 2307,
     "day": 47,
     "word": "as a result of",
     "meaning": "~의 결과로"
   },
   {
-    "id": 2307,
+    "id": 2308,
     "day": 47,
     "word": "as to",
     "meaning": "~에 관하여"
   },
   {
-    "id": 2308,
+    "id": 2309,
     "day": 47,
     "word": "at once",
     "meaning": "즉시, 동시에"
   },
   {
-    "id": 2309,
+    "id": 2310,
     "day": 47,
     "word": "at risk of",
     "meaning": "~의 위험에 처한"
   },
   {
-    "id": 2310,
+    "id": 2311,
     "day": 47,
     "word": "at the cost[expense] of",
     "meaning": "~을 희생하여, ~의 대가로"
   },
   {
-    "id": 2311,
+    "id": 2312,
     "day": 47,
     "word": "at the mercy of",
     "meaning": "~의 처분에 맡겨져, ~에 좌우되어"
   },
   {
-    "id": 2312,
+    "id": 2313,
     "day": 47,
     "word": "back up",
     "meaning": "지지하다, 백업하다, 후진하다"
   },
   {
-    "id": 2313,
+    "id": 2314,
     "day": 47,
     "word": "be apt to RV",
     "meaning": "~하는 경향이 있다, ~하기 쉽다"
   },
   {
-    "id": 2314,
+    "id": 2315,
     "day": 47,
     "word": "be based on",
     "meaning": "~에 기반을 두다"
   },
   {
-    "id": 2315,
+    "id": 2316,
     "day": 47,
     "word": "be bent on RVing",
     "meaning": "~에 전념하다, ~하기로 굳게 결심하다"
   },
   {
-    "id": 2316,
+    "id": 2317,
     "day": 47,
     "word": "be bound to RV",
     "meaning": "반드시 ~하다, ~할 의무가 있다"
   },
   {
-    "id": 2317,
+    "id": 2318,
     "day": 47,
     "word": "be concerned with[about]",
     "meaning": "~와 관련이 있다, ~을 걱정하다"
   },
   {
-    "id": 2318,
+    "id": 2319,
     "day": 47,
     "word": "be engaged in",
     "meaning": "~에 종사하다, ~에 참여하다"
   },
   {
-    "id": 2319,
+    "id": 2320,
     "day": 47,
     "word": "be faced with",
     "meaning": "~에 직면하다"
   },
   {
-    "id": 2320,
+    "id": 2321,
     "day": 47,
     "word": "be inclined to RV",
     "meaning": "~하는 경향이 있다, ~하고 싶어지다"
   },
   {
-    "id": 2321,
+    "id": 2322,
     "day": 47,
     "word": "be likely to RV",
     "meaning": "~할 가능성이 높다"
   },
   {
-    "id": 2322,
+    "id": 2323,
     "day": 47,
     "word": "be subject to",
     "meaning": "~의 대상이 되다, ~을 겪기 쉽다"
   },
   {
-    "id": 2323,
+    "id": 2324,
     "day": 47,
     "word": "be supposed to RV",
     "meaning": "~하기로 되어 있다"
   },
   {
-    "id": 2324,
+    "id": 2325,
     "day": 47,
     "word": "be willing to RV",
     "meaning": "기꺼이 ~하다"
   },
   {
-    "id": 2325,
+    "id": 2326,
     "day": 47,
     "word": "break down",
     "meaning": "고장 나다, 분해하다"
   },
   {
-    "id": 2326,
+    "id": 2327,
     "day": 47,
     "word": "break into",
     "meaning": "침입하다, 갑자기 ~하기 시작하다"
   },
   {
-    "id": 2327,
+    "id": 2328,
     "day": 47,
     "word": "break up",
     "meaning": "헤어지다, 해산하다"
   },
   {
-    "id": 2328,
+    "id": 2329,
     "day": 47,
     "word": "bring about",
     "meaning": "~을 초래하다, 유발하다"
   },
   {
-    "id": 2329,
+    "id": 2330,
     "day": 47,
     "word": "bring out",
     "meaning": "~을 이끌어내다, 출시하다"
   },
   {
-    "id": 2330,
+    "id": 2331,
     "day": 47,
     "word": "bring[put] A to life",
     "meaning": "A에 생기를 불어넣다, A를 되살리다"
   },
   {
-    "id": 2331,
+    "id": 2332,
     "day": 47,
     "word": "bring up",
     "meaning": "기르다, (화제를) 꺼내다"
   },
   {
-    "id": 2332,
+    "id": 2333,
     "day": 47,
     "word": "by means of",
     "meaning": "~에 의하여, ~을 수단으로 하여"
   },
   {
-    "id": 2333,
+    "id": 2334,
     "day": 47,
     "word": "by no means",
     "meaning": "결코 ~이 아닌"
   },
   {
-    "id": 2334,
+    "id": 2335,
     "day": 47,
     "word": "by[in] virtue of",
     "meaning": "~의 힘으로, ~ 덕분에"
   },
   {
-    "id": 2335,
+    "id": 2336,
     "day": 47,
     "word": "call down",
     "meaning": "꾸짖다, 비난하다"
   },
   {
-    "id": 2336,
+    "id": 2337,
     "day": 47,
     "word": "call for",
     "meaning": "~을 요구하다, 필요로 하다"
   },
   {
-    "id": 2337,
+    "id": 2338,
     "day": 47,
     "word": "call off",
     "meaning": "취소하다"
   },
   {
-    "id": 2338,
+    "id": 2339,
     "day": 47,
     "word": "care for",
     "meaning": "돌보다, 좋아하다"
   },
   {
-    "id": 2339,
+    "id": 2340,
     "day": 47,
     "word": "carry on",
     "meaning": "계속하다, 수행하다"
   },
   {
-    "id": 2340,
+    "id": 2341,
     "day": 47,
     "word": "carry out",
     "meaning": "수행하다, 실행하다"
   },
   {
-    "id": 2341,
+    "id": 2342,
     "day": 47,
     "word": "come across",
     "meaning": "우연히 마주치다, 발견하다"
   },
   {
-    "id": 2342,
+    "id": 2343,
     "day": 47,
     "word": "come in handy",
     "meaning": "유용하다, 쓸모가 있다"
   },
   {
-    "id": 2343,
+    "id": 2344,
     "day": 47,
     "word": "come to life",
     "meaning": "활기를 띠다, 되살아나다"
   },
   {
-    "id": 2344,
+    "id": 2345,
     "day": 47,
     "word": "come up with",
     "meaning": "(아이디어·해결책을) 떠올리다, 생각해 내다"
   },
   {
-    "id": 2345,
+    "id": 2346,
     "day": 47,
     "word": "cope with",
     "meaning": "~에 대처하다, 대응하다"
   },
   {
-    "id": 2346,
+    "id": 2347,
     "day": 47,
     "word": "cut back (on)",
     "meaning": "(비용·양을) 줄이다, 삭감하다"
   },
   {
-    "id": 2347,
+    "id": 2348,
     "day": 47,
     "word": "dead end",
     "meaning": "막다른 골목, 교착 상태"
   },
   {
-    "id": 2348,
+    "id": 2349,
     "day": 47,
     "word": "deal with",
     "meaning": "~을 다루다, 처리하다"
   },
   {
-    "id": 2349,
+    "id": 2350,
     "day": 47,
     "word": "depend (up)on",
     "meaning": "~에 의존하다, ~에 달려 있다"
   },
   {
-    "id": 2350,
+    "id": 2351,
     "day": 48,
     "word": "derive from",
     "meaning": "~에서 유래하다, 비롯되다"
   },
   {
-    "id": 2351,
+    "id": 2352,
     "day": 48,
     "word": "do away with",
     "meaning": "~을 없애다, 폐지하다"
   },
   {
-    "id": 2352,
+    "id": 2353,
     "day": 48,
     "word": "do sb good",
     "meaning": "~에게 도움이 되다, 이롭다"
   },
   {
-    "id": 2353,
+    "id": 2354,
     "day": 48,
     "word": "do without",
     "meaning": "~ 없이 지내다"
   },
   {
-    "id": 2354,
+    "id": 2355,
     "day": 48,
     "word": "down-to-earth",
     "meaning": "현실적인, 실용적인"
   },
   {
-    "id": 2355,
+    "id": 2356,
     "day": 48,
     "word": "dwell on",
     "meaning": "~을 곰곰이 생각하다, 집착하다"
   },
   {
-    "id": 2356,
+    "id": 2357,
     "day": 48,
     "word": "end up",
     "meaning": "결국 ~하게 되다"
   },
   {
-    "id": 2357,
+    "id": 2358,
     "day": 48,
     "word": "figure out",
     "meaning": "이해하다, 알아내다"
   },
   {
-    "id": 2358,
+    "id": 2359,
     "day": 48,
     "word": "fill in",
     "meaning": "(빈칸을) 채우다, 대리하다"
   },
   {
-    "id": 2359,
+    "id": 2360,
     "day": 48,
     "word": "fill out",
     "meaning": "(서식을) 작성하다"
   },
   {
-    "id": 2360,
+    "id": 2361,
     "day": 48,
     "word": "for good",
     "meaning": "영구히, 영원히"
   },
   {
-    "id": 2361,
+    "id": 2362,
     "day": 48,
     "word": "for the sake of",
     "meaning": "~을 위하여"
   },
   {
-    "id": 2362,
+    "id": 2363,
     "day": 48,
     "word": "for want[lack] of",
     "meaning": "~이 부족하여"
   },
   {
-    "id": 2363,
+    "id": 2364,
     "day": 48,
     "word": "from time to time",
     "meaning": "때때로, 가끔"
   },
   {
-    "id": 2364,
+    "id": 2365,
     "day": 48,
     "word": "get across",
     "meaning": "이해시키다, 전달하다"
   },
   {
-    "id": 2365,
+    "id": 2366,
     "day": 48,
     "word": "get along with",
     "meaning": "~와 잘 지내다"
   },
   {
-    "id": 2366,
+    "id": 2367,
     "day": 48,
     "word": "get in one's way",
     "meaning": "~을 방해하다"
   },
   {
-    "id": 2367,
+    "id": 2368,
     "day": 48,
     "word": "get out of",
     "meaning": "~에서 벗어나다, ~을 피하다"
   },
   {
-    "id": 2368,
+    "id": 2369,
     "day": 48,
     "word": "get over",
     "meaning": "극복하다, 회복하다"
   },
   {
-    "id": 2369,
+    "id": 2370,
     "day": 48,
     "word": "get through",
     "meaning": "통과하다, 끝내다, 연결되다"
   },
   {
-    "id": 2370,
+    "id": 2371,
     "day": 48,
     "word": "give in",
     "meaning": "굴복하다, 항복하다"
   },
   {
-    "id": 2371,
+    "id": 2372,
     "day": 48,
     "word": "give rise to",
     "meaning": "~을 야기하다, 일으키다"
   },
   {
-    "id": 2372,
+    "id": 2373,
     "day": 48,
     "word": "give up",
     "meaning": "포기하다"
   },
   {
-    "id": 2373,
+    "id": 2374,
     "day": 48,
     "word": "give way to",
     "meaning": "~에 굴복하다, ~로 대체되다"
   },
   {
-    "id": 2374,
+    "id": 2375,
     "day": 48,
     "word": "go over",
     "meaning": "검토하다, 복습하다"
   },
   {
-    "id": 2375,
+    "id": 2376,
     "day": 48,
     "word": "go through",
     "meaning": "겪다, 경험하다, 조사하다"
   },
   {
-    "id": 2376,
+    "id": 2377,
     "day": 48,
     "word": "hand down",
     "meaning": "물려주다, 전해주다"
   },
   {
-    "id": 2377,
+    "id": 2378,
     "day": 48,
     "word": "hand in",
     "meaning": "제출하다"
   },
   {
-    "id": 2378,
+    "id": 2379,
     "day": 48,
     "word": "have nothing to do with",
     "meaning": "~와 아무 관련이 없다"
   },
   {
-    "id": 2379,
+    "id": 2380,
     "day": 48,
     "word": "have trouble[difficulty] (in) RVing",
     "meaning": "~하는 데 어려움을 겪다"
   },
   {
-    "id": 2380,
+    "id": 2381,
     "day": 48,
     "word": "hit upon",
     "meaning": "우연히 생각해 내다, 발견하다"
   },
   {
-    "id": 2381,
+    "id": 2382,
     "day": 48,
     "word": "hold (on) to",
     "meaning": "~을 꽉 붙잡다, 고수하다"
   },
   {
-    "id": 2382,
+    "id": 2383,
     "day": 48,
     "word": "hold back",
     "meaning": "억제하다, 저지하다"
   },
   {
-    "id": 2383,
+    "id": 2384,
     "day": 48,
     "word": "in accordance with",
     "meaning": "~에 따라, ~과 일치하여"
   },
   {
-    "id": 2384,
+    "id": 2385,
     "day": 48,
     "word": "in addition to",
     "meaning": "~에 더하여, ~뿐만 아니라"
   },
   {
-    "id": 2385,
+    "id": 2386,
     "day": 48,
     "word": "in case S+V",
     "meaning": "~할 경우에 대비하여"
   },
   {
-    "id": 2386,
+    "id": 2387,
     "day": 48,
     "word": "in charge of",
     "meaning": "~을 담당하는, ~을 책임지는"
   },
   {
-    "id": 2387,
+    "id": 2388,
     "day": 48,
     "word": "in comparison with[to]",
     "meaning": "~와 비교하여"
   },
   {
-    "id": 2388,
+    "id": 2389,
     "day": 48,
     "word": "in connection with",
     "meaning": "~와 관련하여"
   },
   {
-    "id": 2389,
+    "id": 2390,
     "day": 48,
     "word": "in consequence of",
     "meaning": "~의 결과로"
   },
   {
-    "id": 2390,
+    "id": 2391,
     "day": 48,
     "word": "in effect",
     "meaning": "사실상, 효력이 있는"
   },
   {
-    "id": 2391,
+    "id": 2392,
     "day": 48,
     "word": "in favor of",
     "meaning": "~에 찬성하여, ~을 지지하여"
   },
   {
-    "id": 2392,
+    "id": 2393,
     "day": 48,
     "word": "in honor of",
     "meaning": "~을 기념하여, ~에게 경의를 표하여"
   },
   {
-    "id": 2393,
+    "id": 2394,
     "day": 48,
     "word": "in spite of",
     "meaning": "~에도 불구하고"
   },
   {
-    "id": 2394,
+    "id": 2395,
     "day": 48,
     "word": "in terms of",
     "meaning": "~의 측면에서, ~에 관하여"
   },
   {
-    "id": 2395,
+    "id": 2396,
     "day": 48,
     "word": "in the face of",
     "meaning": "~에 직면하여, ~에도 불구하고"
   },
   {
-    "id": 2396,
+    "id": 2397,
     "day": 48,
     "word": "in the wake of",
     "meaning": "~의 결과로, ~의 뒤를 이어"
   },
   {
-    "id": 2397,
+    "id": 2398,
     "day": 48,
     "word": "in time",
     "meaning": "제시간에, 머지않아"
   },
   {
-    "id": 2398,
+    "id": 2399,
     "day": 48,
     "word": "in view of",
     "meaning": "~을 고려하여, ~의 견지에서"
   },
   {
-    "id": 2399,
+    "id": 2400,
     "day": 48,
     "word": "jump to a conclusion",
     "meaning": "성급히 결론을 내리다"
   },
   {
-    "id": 2400,
+    "id": 2401,
     "day": 49,
     "word": "keep abreast of[with]",
     "meaning": "~에 뒤처지지 않다, 최신 정보를 파악하다"
   },
   {
-    "id": 2401,
+    "id": 2402,
     "day": 49,
     "word": "keep away from",
     "meaning": "~을 멀리하다, 피하다"
   },
   {
-    "id": 2402,
+    "id": 2403,
     "day": 49,
     "word": "keep in mind",
     "meaning": "명심하다, 기억하다"
   },
   {
-    "id": 2403,
+    "id": 2404,
     "day": 49,
     "word": "keep track of",
     "meaning": "~을 계속 파악하다, 추적하다"
   },
   {
-    "id": 2404,
+    "id": 2405,
     "day": 49,
     "word": "keep up with",
     "meaning": "~을 따라잡다, 보조를 맞추다"
   },
   {
-    "id": 2405,
+    "id": 2406,
     "day": 49,
     "word": "lay off",
     "meaning": "해고하다"
   },
   {
-    "id": 2406,
+    "id": 2407,
     "day": 49,
     "word": "lay out",
     "meaning": "배치하다, 설계하다"
   },
   {
-    "id": 2407,
+    "id": 2408,
     "day": 49,
     "word": "lead to",
     "meaning": "~으로 이어지다, 초래하다"
   },
   {
-    "id": 2408,
+    "id": 2409,
     "day": 49,
     "word": "leave out",
     "meaning": "빼놓다, 제외하다"
   },
   {
-    "id": 2409,
+    "id": 2410,
     "day": 49,
     "word": "let down",
     "meaning": "실망시키다"
   },
   {
-    "id": 2410,
+    "id": 2411,
     "day": 49,
     "word": "let go of",
     "meaning": "~을 놓아주다, 포기하다"
   },
   {
-    "id": 2411,
+    "id": 2412,
     "day": 49,
     "word": "live on",
     "meaning": "~을 먹고 살다, 계속 살다"
   },
   {
-    "id": 2412,
+    "id": 2413,
     "day": 49,
     "word": "look after",
     "meaning": "돌보다"
   },
   {
-    "id": 2413,
+    "id": 2414,
     "day": 49,
     "word": "look down on",
     "meaning": "경멸하다, 깔보다"
   },
   {
-    "id": 2414,
+    "id": 2415,
     "day": 49,
     "word": "look forward to N[RVing]",
     "meaning": "~을 고대하다"
   },
   {
-    "id": 2415,
+    "id": 2416,
     "day": 49,
     "word": "look into",
     "meaning": "조사하다"
   },
   {
-    "id": 2416,
+    "id": 2417,
     "day": 49,
     "word": "look up to",
     "meaning": "존경하다"
   },
   {
-    "id": 2417,
+    "id": 2418,
     "day": 49,
     "word": "look upon A as B",
     "meaning": "A를 B로 여기다"
   },
   {
-    "id": 2418,
+    "id": 2419,
     "day": 49,
     "word": "lose track of",
     "meaning": "~을 놓치다, 행방을 잃다"
   },
   {
-    "id": 2419,
+    "id": 2420,
     "day": 49,
     "word": "make a point of RVing",
     "meaning": "반드시 ~하다"
   },
   {
-    "id": 2420,
+    "id": 2421,
     "day": 49,
     "word": "make believe",
     "meaning": "~인 척하다"
   },
   {
-    "id": 2421,
+    "id": 2422,
     "day": 49,
     "word": "make light of",
     "meaning": "경시하다, 대수롭지 않게 여기다"
   },
   {
-    "id": 2422,
+    "id": 2423,
     "day": 49,
     "word": "make out",
     "meaning": "이해하다, 알아보다"
   },
   {
-    "id": 2423,
+    "id": 2424,
     "day": 49,
     "word": "make sense",
     "meaning": "이치에 맞다, 말이 되다"
   },
   {
-    "id": 2424,
+    "id": 2425,
     "day": 49,
     "word": "make sure",
     "meaning": "확실히 하다, 확인하다"
   },
   {
-    "id": 2425,
+    "id": 2426,
     "day": 49,
     "word": "make up",
     "meaning": "구성하다, 지어내다"
   },
   {
-    "id": 2426,
+    "id": 2427,
     "day": 49,
     "word": "make up for",
     "meaning": "보상하다, 만회하다"
   },
   {
-    "id": 2427,
+    "id": 2428,
     "day": 49,
     "word": "net worth",
     "meaning": "순자산"
   },
   {
-    "id": 2428,
+    "id": 2429,
     "day": 49,
     "word": "on account of",
     "meaning": "~ 때문에"
   },
   {
-    "id": 2429,
+    "id": 2430,
     "day": 49,
     "word": "on behalf of",
     "meaning": "~을 대표하여, 대신하여"
   },
   {
-    "id": 2430,
+    "id": 2431,
     "day": 49,
     "word": "on the contrary",
     "meaning": "그와는 반대로"
   },
   {
-    "id": 2431,
+    "id": 2432,
     "day": 49,
     "word": "out of date",
     "meaning": "구식의, 시대에 뒤떨어진"
   },
   {
-    "id": 2432,
+    "id": 2433,
     "day": 49,
     "word": "out of order",
     "meaning": "고장 난, 순서가 틀린"
   },
   {
-    "id": 2433,
+    "id": 2434,
     "day": 49,
     "word": "out of stock",
     "meaning": "품절된, 재고가 없는"
   },
   {
-    "id": 2434,
+    "id": 2435,
     "day": 49,
     "word": "out of the question",
     "meaning": "불가능한, 논의의 여지가 없는"
   },
   {
-    "id": 2435,
+    "id": 2436,
     "day": 49,
     "word": "pass away",
     "meaning": "세상을 떠나다, 사망하다"
   },
   {
-    "id": 2436,
+    "id": 2437,
     "day": 49,
     "word": "pass down",
     "meaning": "물려주다, 전수하다"
   },
   {
-    "id": 2437,
+    "id": 2438,
     "day": 49,
     "word": "pass out",
     "meaning": "기절하다, 나누어 주다"
   },
   {
-    "id": 2438,
+    "id": 2439,
     "day": 49,
     "word": "pay attention to",
     "meaning": "~에 주의를 기울이다"
   },
   {
-    "id": 2439,
+    "id": 2440,
     "day": 49,
     "word": "pay off",
     "meaning": "성과를 거두다, 빚을 다 갚다"
   },
   {
-    "id": 2440,
+    "id": 2441,
     "day": 49,
     "word": "pick up",
     "meaning": "집어 들다, 태우러 가다"
   },
   {
-    "id": 2441,
+    "id": 2442,
     "day": 49,
     "word": "pros and cons",
     "meaning": "장단점, 찬반양론"
   },
   {
-    "id": 2442,
+    "id": 2443,
     "day": 49,
     "word": "put[lay] aside",
     "meaning": "~을 제쳐 두다, 저축하다"
   },
   {
-    "id": 2443,
+    "id": 2444,
     "day": 49,
     "word": "put off",
     "meaning": "연기하다, 미루다"
   },
   {
-    "id": 2444,
+    "id": 2445,
     "day": 49,
     "word": "put on",
     "meaning": "(옷 등을) 입다, (공연을) 무대에 올리다"
   },
   {
-    "id": 2445,
+    "id": 2446,
     "day": 49,
     "word": "put up with",
     "meaning": "~을 참다, 견디다"
   },
   {
-    "id": 2446,
+    "id": 2447,
     "day": 49,
     "word": "read between the lines",
     "meaning": "행간을 읽다, 숨은 뜻을 파악하다"
   },
   {
-    "id": 2447,
+    "id": 2448,
     "day": 49,
     "word": "refer to",
     "meaning": "~을 언급하다, ~을 참고하다"
   },
   {
-    "id": 2448,
+    "id": 2449,
     "day": 49,
     "word": "regardless of",
     "meaning": "~에 상관없이"
   },
   {
-    "id": 2449,
+    "id": 2450,
     "day": 49,
     "word": "root out",
     "meaning": "근절하다, 뿌리 뽑다"
   },
   {
-    "id": 2450,
+    "id": 2451,
     "day": 50,
     "word": "rule out",
     "meaning": "배제하다, 제외하다"
   },
   {
-    "id": 2451,
+    "id": 2452,
     "day": 50,
     "word": "run across",
     "meaning": "우연히 만나다, 우연히 발견하다"
   },
   {
-    "id": 2452,
+    "id": 2453,
     "day": 50,
     "word": "run for",
     "meaning": "(선거 등에) 출마하다"
   },
   {
-    "id": 2453,
+    "id": 2454,
     "day": 50,
     "word": "run out of",
     "meaning": "~을 다 써 버리다, 고갈되다"
   },
   {
-    "id": 2454,
+    "id": 2455,
     "day": 50,
     "word": "second to none",
     "meaning": "최고의, 누구에게도 뒤지지 않는"
   },
   {
-    "id": 2455,
+    "id": 2456,
     "day": 50,
     "word": "set apart",
     "meaning": "구별 짓다, 따로 떼어 두다"
   },
   {
-    "id": 2456,
+    "id": 2457,
     "day": 50,
     "word": "set back",
     "meaning": "지연시키다, 방해하다"
   },
   {
-    "id": 2457,
+    "id": 2458,
     "day": 50,
     "word": "set off",
     "meaning": "출발하다, 유발하다, 폭발시키다"
   },
   {
-    "id": 2458,
+    "id": 2459,
     "day": 50,
     "word": "set up",
     "meaning": "설립하다, 설치하다, 마련하다"
   },
   {
-    "id": 2459,
+    "id": 2460,
     "day": 50,
     "word": "show off",
     "meaning": "자랑하다, 과시하다"
   },
   {
-    "id": 2460,
+    "id": 2461,
     "day": 50,
     "word": "side effect",
     "meaning": "부작용"
   },
   {
-    "id": 2461,
+    "id": 2462,
     "day": 50,
     "word": "speak ill of",
     "meaning": "~을 험담하다, 나쁘게 말하다"
   },
   {
-    "id": 2462,
+    "id": 2463,
     "day": 50,
     "word": "stand by",
     "meaning": "대기하다, 지지하다, 방관하다"
   },
   {
-    "id": 2463,
+    "id": 2464,
     "day": 50,
     "word": "stand for",
     "meaning": "~을 의미하다, 상징하다, 지지하다"
   },
   {
-    "id": 2464,
+    "id": 2465,
     "day": 50,
     "word": "stand out",
     "meaning": "두드러지다, 눈에 띄다"
   },
   {
-    "id": 2465,
+    "id": 2466,
     "day": 50,
     "word": "stand up for",
     "meaning": "~을 옹호하다, 지지하다"
   },
   {
-    "id": 2466,
+    "id": 2467,
     "day": 50,
     "word": "stand up to",
     "meaning": "~에 맞서다, 견뎌 내다"
   },
   {
-    "id": 2467,
+    "id": 2468,
     "day": 50,
     "word": "steer clear of",
     "meaning": "~을 피하다, 가까이하지 않다"
   },
   {
-    "id": 2468,
+    "id": 2469,
     "day": 50,
     "word": "stick to",
     "meaning": "~을 고수하다, 계속하다"
   },
   {
-    "id": 2469,
+    "id": 2470,
     "day": 50,
     "word": "struggle to RV",
     "meaning": "~하려고 애쓰다, 고군분투하다"
   },
   {
-    "id": 2470,
+    "id": 2471,
     "day": 50,
     "word": "take advantage of",
     "meaning": "~을 이용하다, 활용하다"
   },
   {
-    "id": 2471,
+    "id": 2472,
     "day": 50,
     "word": "take after",
     "meaning": "~을 닮다"
   },
   {
-    "id": 2472,
+    "id": 2473,
     "day": 50,
     "word": "take apart",
     "meaning": "~을 분해하다"
   },
   {
-    "id": 2473,
+    "id": 2474,
     "day": 50,
     "word": "take care of",
     "meaning": "~을 돌보다, 처리하다"
   },
   {
-    "id": 2474,
+    "id": 2475,
     "day": 50,
     "word": "take down",
     "meaning": "적다, 철거하다"
   },
   {
-    "id": 2475,
+    "id": 2476,
     "day": 50,
     "word": "take for granted",
     "meaning": "~을 당연하게 여기다"
   },
   {
-    "id": 2476,
+    "id": 2477,
     "day": 50,
     "word": "take in",
     "meaning": "이해하다, 받아들이다, 속이다"
   },
   {
-    "id": 2477,
+    "id": 2478,
     "day": 50,
     "word": "take into account[consideration]",
     "meaning": "~을 고려하다"
   },
   {
-    "id": 2478,
+    "id": 2479,
     "day": 50,
     "word": "take off",
     "meaning": "이륙하다, 벗다, 급성장하다"
   },
   {
-    "id": 2479,
+    "id": 2480,
     "day": 50,
     "word": "take on",
     "meaning": "떠맡다, 고용하다, (성격을) 띠다"
   },
   {
-    "id": 2480,
+    "id": 2481,
     "day": 50,
     "word": "take over",
     "meaning": "인계받다, 인수하다"
   },
   {
-    "id": 2481,
+    "id": 2482,
     "day": 50,
     "word": "take part in",
     "meaning": "~에 참여하다"
   },
   {
-    "id": 2482,
+    "id": 2483,
     "day": 50,
     "word": "take place",
     "meaning": "일어나다, 개최되다"
   },
   {
-    "id": 2483,
+    "id": 2484,
     "day": 50,
     "word": "take up",
     "meaning": "(시간·공간을) 차지하다, 시작하다"
   },
   {
-    "id": 2484,
+    "id": 2485,
     "day": 50,
     "word": "touch off",
     "meaning": "촉발하다, 유발하다"
   },
   {
-    "id": 2485,
+    "id": 2486,
     "day": 50,
     "word": "turn down",
     "meaning": "거절하다, (소리·온도를) 낮추다"
   },
   {
-    "id": 2486,
+    "id": 2487,
     "day": 50,
     "word": "turn in",
     "meaning": "제출하다, 자수하다, 잠자리에 들다"
   },
   {
-    "id": 2487,
+    "id": 2488,
     "day": 50,
     "word": "turn on",
     "meaning": "켜다, 공격하다"
   },
   {
-    "id": 2488,
+    "id": 2489,
     "day": 50,
     "word": "turn out",
     "meaning": "~인 것으로 판명되다, 생산하다"
   },
   {
-    "id": 2489,
+    "id": 2490,
     "day": 50,
     "word": "turn to",
     "meaning": "~에 의지하다, ~로 향하다"
   },
   {
-    "id": 2490,
+    "id": 2491,
     "day": 50,
     "word": "use up",
     "meaning": "다 써버리다, 소진하다"
   },
   {
-    "id": 2491,
+    "id": 2492,
     "day": 50,
     "word": "vice versa",
     "meaning": "반대로, 역으로"
   },
   {
-    "id": 2492,
+    "id": 2493,
     "day": 50,
     "word": "wear out",
     "meaning": "닳아 없어지다, 지치게 하다"
   },
   {
-    "id": 2493,
+    "id": 2494,
     "day": 50,
     "word": "weed out",
     "meaning": "제거하다, 솎아 내다"
   },
   {
-    "id": 2494,
+    "id": 2495,
     "day": 50,
     "word": "well off",
     "meaning": "부유한, 형편이 좋은"
   },
   {
-    "id": 2495,
+    "id": 2496,
     "day": 50,
     "word": "when it comes to",
     "meaning": "~에 관한 한"
   },
   {
-    "id": 2496,
+    "id": 2497,
     "day": 50,
     "word": "wind up",
     "meaning": "결국 ~하게 되다, 마무리하다"
   },
   {
-    "id": 2497,
+    "id": 2498,
     "day": 50,
     "word": "with regard[respect] to",
     "meaning": "~에 관하여"
   },
   {
-    "id": 2498,
+    "id": 2499,
     "day": 50,
     "word": "work on",
     "meaning": "~에 착수하다, 공들이다"
   },
   {
-    "id": 2499,
+    "id": 2500,
     "day": 50,
     "word": "work out",
     "meaning": "운동하다, 해결하다, 잘 풀리다"
