@@ -1,7 +1,7 @@
 import { AlertCircle, CheckCircle2, Download, FileJson, RotateCcw, Upload } from 'lucide-react'
 import { useRef, useState } from 'react'
 import type { WordItem } from '../types/vocab'
-import { parseAndValidateWordsJson } from '../utils/storage'
+import { DEFAULT_WORDS, parseAndValidateWordsJson } from '../utils/storage'
 
 interface DataImportPanelProps {
   words: WordItem[]
@@ -95,7 +95,7 @@ export function DataImportPanel({
     onResetDefault()
     setFeedback({
       type: 'success',
-      message: '기본 단어장(Day 1~3, 총 15개)으로 복원했습니다.',
+      message: `기본 단어장(총 ${DEFAULT_WORDS.length.toLocaleString()}개)으로 복원했습니다.`,
     })
   }
 

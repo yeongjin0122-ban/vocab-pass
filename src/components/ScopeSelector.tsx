@@ -175,7 +175,12 @@ export function ScopeSelector({
       <section className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-[0_2px_14px_rgb(15,23,42,0.03)] sm:p-6">
         <div className="mb-4 flex items-start justify-between gap-2">
           <div className="min-w-0">
-            <h2 className="text-base font-bold text-slate-900">Day 선택</h2>
+            <div className="flex items-center gap-2">
+              <h2 className="text-base font-bold text-slate-900">Day 선택</h2>
+              <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-slate-600">
+                {settings.selectedDays.length}/{availableDays.length} Day
+              </span>
+            </div>
             <p className="mt-0.5 text-xs text-slate-500">
               원하는 Day를 여러 개 선택하거나 구간을 지정할 수 있습니다.
             </p>
@@ -202,48 +207,17 @@ export function ScopeSelector({
           </div>
         </div>
 
-        {/* Multi-select Day Chips */}
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Day 다중 선택">
-          {availableDays.map((day) => {
-            const selected = selectedDaySet.has(day)
-            const count = dayWordCounts.get(day) ?? 0
-            return (
-              <button
-                key={day}
-                type="button"
-                id={`day-chip-${day}`}
-                aria-pressed={selected}
-                onClick={() => toggleDay(day)}
-                className={`inline-flex min-h-[42px] items-center gap-1.5 rounded-2xl border px-3.5 py-2 text-sm font-semibold transition-all duration-150 active:scale-[0.97] ${
-                  selected
-                    ? 'border-slate-900 bg-slate-900 text-white shadow-xs'
-                    : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50'
-                }`}
-              >
-                <span>Day {day}</span>
-                <span
-                  className={`rounded-full px-1.5 py-0.5 text-[11px] font-medium tabular-nums ${
-                    selected ? 'bg-white/15 text-slate-200' : 'bg-slate-100 text-slate-400'
-                  }`}
-                >
-                  {count}
-                </span>
-              </button>
-            )
-          })}
-        </div>
-
         {/* Day Range Quick Picker */}
         {availableDays.length > 1 && (
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
-            <span className="text-xs font-semibold text-slate-500">Day 구간 지정</span>
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-100 bg-slate-50/70 px-3.5 py-2.5">
+            <span className="text-xs font-semibold text-slate-600">Day 구간 빠른 지정</span>
             <div className="flex items-center gap-2">
               <select
                 id="day-range-start"
                 aria-label="시작 Day"
                 value={effectiveRangeStartDay}
                 onChange={(e) => handleRangeStartDayChange(Number(e.target.value))}
-                className="h-9 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs font-semibold text-slate-800 focus:border-slate-900 focus:bg-white focus:outline-none"
+                className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-800 focus:border-slate-900 focus:outline-none"
               >
                 {availableDays.map((d) => (
                   <option key={d} value={d}>
@@ -257,7 +231,7 @@ export function ScopeSelector({
                 aria-label="끝 Day"
                 value={effectiveRangeEndDay}
                 onChange={(e) => handleRangeEndDayChange(Number(e.target.value))}
-                className="h-9 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs font-semibold text-slate-800 focus:border-slate-900 focus:bg-white focus:outline-none"
+                className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-800 focus:border-slate-900 focus:outline-none"
               >
                 {availableDays.map((d) => (
                   <option key={d} value={d}>
@@ -268,6 +242,45 @@ export function ScopeSelector({
             </div>
           </div>
         )}
+
+        {/* Multi-select Day Chips */}
+        <div
+          className={
+            availableDays.length > 12
+              ? 'grid max-h-[264px] grid-cols-3 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-5 sm:gap-2'
+              : 'flex flex-wrap gap-2'
+          }
+          role="group"
+          aria-label="Day 다중 선택"
+        >
+          {availableDays.map((day) => {
+            const selected = selectedDaySet.has(day)
+            const count = dayWordCounts.get(day) ?? 0
+            return (
+              <button
+                key={day}
+                type="button"
+                id={`day-chip-${day}`}
+                aria-pressed={selected}
+                onClick={() => toggleDay(day)}
+                className={`inline-flex min-h-[40px] items-center justify-center gap-1 rounded-2xl border px-2.5 py-2 text-xs font-semibold transition-all duration-150 active:scale-[0.97] sm:px-3 sm:text-sm ${
+                  selected
+                    ? 'border-slate-900 bg-slate-900 text-white shadow-xs'
+                    : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50'
+                }`}
+              >
+                <span className="whitespace-nowrap">Day {day}</span>
+                <span
+                  className={`rounded-full px-1.5 py-0.5 text-[10px] font-medium tabular-nums ${
+                    selected ? 'bg-white/15 text-slate-200' : 'bg-slate-100 text-slate-400'
+                  }`}
+                >
+                  {count}
+                </span>
+              </button>
+            )
+          })}
+        </div>
       </section>
 
       {/* Card 2: Word Number Range & Sort & Pass Behavior */}
